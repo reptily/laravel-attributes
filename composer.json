@@ -1,0 +1,32 @@
+{
+    "name": "reptily/laravel-attributes",
+    "description": "Adding Attributes to the Laravel Framework",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Reptily\\LaravelAttributes\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Reptily",
+            "email": "reptily@mail.ru",
+            "homepage": "https://255255255.ru",
+            "role": "Author"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "php": "^8.0",
+        "laravel/framework": "^9.0|^10.0|^11.0|^12.0"
+    },
+    "require-dev": {
+    },
+    "extra": {
+    "laravel": {
+      "providers": [
+        "Reptily\\LaravelAttributes\\LaravelAttributesServiceProvider"
+      ]
+    }
+  }
+}

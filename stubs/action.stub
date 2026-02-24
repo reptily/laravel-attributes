@@ -1,0 +1,18 @@
+<?php
+
+namespace {{ namespace }};
+
+use Reptily\LaravelAttributes\ActionInterface;
+
+class {{ class }} implements ActionInterface
+{
+    public function before(array $params): void
+    {
+        // Логика до выполнения метода
+    }
+
+    public function after(array $params): void
+    {
+        // Логика после выполнения метода
+    }
+}
